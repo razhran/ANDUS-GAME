@@ -1,1 +1,1 @@
-# Random
+ANDUS V8 — static PWA. Upload all files to HTTPS hosting. Test ending button opens the phone without affecting scores. Story level 8: survive in the marked phone room to pick it up; any 4 digits unlock. Audio: ring, new two-party dialogue, 2.5 s blackout, louder synthetic shots. Score PNG 1080×2160. Existing saves retained.
